@@ -1,3 +1,5 @@
+# Environment Variables
+
 | Key Name                    | Excepted Value Type                      | Description                                                                                                                                          |
 |-----------------------------|------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
 | NODE_ENV                    | String, either production or development | If you are simply just using this bot, either omit this value or set it to "production"                                                              |
