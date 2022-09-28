@@ -23,3 +23,25 @@
 | TWITTER_READ_DELAY          | Integer (optional)                       | The amount of time to wait before checking if the message has correctly set in milliseconds                                                          |
 | DEVIANTART_CLIENT_ID        | String (optional)                        |                                                                                                                                                      |
 | DEVIANTART_CLIENT_SECRET    | String (optional)                        |                                                                                                                                                      |
+
+
+Any value above listed as (optional) may be entirely removed from your `.env` file if you do not intend to use the value.
+
+If you are not intending to use a site, please ensure you add it to your `DISABLED_SITES` value, the value placed in this list is based on the file names in [this directory](https://github.com/Sn0wCrack/saucybot-discord/tree/master/src/sites) and is case-sensitive.
+
+# Types
+
+## String
+A textual value that may contain letters, numbers or symbols, generally wrapped in double quotes (")
+
+Example: `NODE_ENV="production"` or `PIXIV_LOGIN="test@gmail.com"`
+
+## Integer
+A whole number value
+
+Example: `DISCORD_SHARD_SPAWN_TIMEOUT=3000` or `PIXIV_POST_LIMIT=100`
+
+## List of X
+A list of a type, where the type is X. A list is defined as a string that is separated by commas.
+
+Example: `DISABLED_SITES=Pixiv,ExHentai,NewGrounds`
