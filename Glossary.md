@@ -2,7 +2,9 @@
 
 ## Public Instance, Publicly Hosted Version, Public Version
 
-All of these are terms to describe the version of SaucyBot you add to your discord server by clicking the invite link in this repository or on top.gg
+All of these are terms to describe the version of SaucyBot you add to your discord server by clicking the invite link in this repository or on top.gg.
+
+This version of SaucyBot is hosted, maintained and paid for by myself with contributions from Patreon.
 
 
 ## Local Instance, Private Instance, Self Hosted Version
