@@ -29,6 +29,8 @@ Any value above listed as (optional) may be entirely removed from your `.env` fi
 
 If you are not intending to use a site, please ensure you add it to your `DISABLED_SITES` value, the value placed in this list is based on the file names in [this directory](https://github.com/Sn0wCrack/saucybot-discord/tree/master/src/sites) and is case-sensitive.
 
+When debugging please ensure you do not share any values from your .env that are related to any site that could have compromising details in it, such as API keys, cookies, etc. as this could lead to your account on these services becoming compromised.
+
 # Types
 
 ## String
